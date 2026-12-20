@@ -1,0 +1,78 @@
+Condition,original_2017,wonder_2017,difference
+"Anaplasmosis, caused by Anaplasma phagoc",5956.0,5762,-194.0
+Anthrax,0.0,0,0.0
+Babesiosis,2689.0,2368,-321.0
+"Botulism, foodborne",19.0,19,0.0
+"Botulism, infant",141.0,137,-4.0
+"Botulism, other /wound",22.0,21,-1.0
+Brucellosis,145.0,140,-5.0
+California serogroup v. neuroinvasive,0.0,121,121.0
+Campylobacteriosis,67606.0,67537,-69.0
+Chickenpox (Varicella),8920.0,8775,-145.0
+Chikungunya virus diseases,0.0,156,156.0
+Cholera,11.0,10,-1.0
+Coccidioidomycosis,14512.0,14364,-148.0
+Cryptosporidiosis,11423.0,11414,-9.0
+Cyclosporiasis,1202.0,1194,-8.0
+Dengue,0.0,446,446.0
+Diphtheria,1.0,0,-1.0
+Eastern equine enceph v. neuroinvasive,0.0,5,5.0
+"Ehrlichiosis, caused by E. ewingii",45.0,45,0.0
+"Ehrlichiosis, caused by Ehrlichia chaffe",1917.0,1642,-275.0
+"Ehrlichiosis/Anaplasmosis, undetermined",294.0,269,-25.0
+Giardiasis,15236.0,15193,-43.0
+Gonorrhea,,555608,
+Haemophilus influenzae,5581.0,5548,-33.0
+Hansen disease,110.0,94,-16.0
+Hantavirus Pulmonary Syndrome (HPS),33.0,33,0.0
+Hantavirus infection (non-HPS),3.0,2,-1.0
+Hemolytic uremic syndrome post-diarrheal,338.0,338,0.0
+"Hepatitis A, v. acute",3437.0,3365,-72.0
+"Hepatitis B, v. Infection Perinatal",42.0,31,-11.0
+"Hepatitis B, v. acute",3929.0,3409,-520.0
+"Hepatitis C, v. acute",4240.0,4225,-15.0
+Influenza-Associated Pediatric Mortality,126.0,126,0.0
+"Invasive pneu, dis. all ages",19881.0,19780,-101.0
+Legionellosis,7654.0,7458,-196.0
+Leptospirosis,195.0,72,-123.0
+Listeriosis,891.0,887,-4.0
+Lyme disease,51786.0,42743,-9043.0
+Malaria,2066.0,2056,-10.0
+"Measles, Total",128.0,120,-8.0
+Meningococcal disease,363.0,353,-10.0
+Mumps,6608.0,6109,-499.0
+Novel Influenza A virus infections,66.0,66,0.0
+Pertussis,19388.0,18975,-413.0
+Plague,5.0,5,0.0
+"Polio, paralytic",0.0,0,0.0
+Powassan v. neuroinvasive,0.0,33,33.0
+Psittacosis (ornithosis),6.0,5,-1.0
+"Q fever, acute",165.0,153,-12.0
+"Q fever, chronic",41.0,40,-1.0
+"Rabies, animal",3264.0,4423,1159.0
+"Rabies, human",2.0,2,0.0
+Rubella,10.0,7,-3.0
+"Rubella, cong. syndrome",5.0,5,0.0
+Salmonellosis,54932.0,54285,-647.0
+Shiga Toxin-prod E. Coli (STEC),10575.0,8672,-1903.0
+Shigellosis,14978.0,14912,-66.0
+Smallpox,,0,
+Spotted Fever Rickettsiosis,8935.0,6248,-2687.0
+St. Louis enceph v. neuroinvasive,0.0,6,6.0
+Staphylococcus (VISA),112.0,109,-3.0
+Staphylococcus (VRSA),4.0,3,-1.0
+Streptococcal toxic-shock syndrome,372.0,372,0.0
+Syphilis,,30644,
+Tetanus,34.0,33,-1.0
+Toxic-shock syndrome (staphylococcal),32.0,30,-2.0
+Trichinellosis,17.0,15,-2.0
+Tuberculosis,0.0,9105,9105.0
+Tularemia,242.0,239,-3.0
+Typhoid fever,455.0,419,-36.0
+Vibriosis (non-cholera Vibrio spec inf),2090.0,2085,-5.0
+Viral Hemorrhagic Fevers,0.0,0,0.0
+West Nile v. neuroinvasive,0.0,1425,1425.0
+West Nile v. non-neuroinvasive,0.0,672,672.0
+Western equine enceph v. neuroinvasive,0.0,0,0.0
+Yellow fever,0.0,0,0.0
+Zika virus,0.0,519,519.0
