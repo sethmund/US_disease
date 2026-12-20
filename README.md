@@ -13,6 +13,8 @@ Annual US case counts of notifiable diseases, 1943–2023.
 ## 2018–2023
 Counts for 2018–2023 come from the CDC WONDER NNDSS Annual Summary query (https://wonder.cdc.gov/nndss-annual-summary.html), pulled Dec 2026. They are finalized counts for US residents and exclude territories. The original series stays as is through 2017.
 
+As of Dec 2026, 2023 is the latest finalized year. The newest annual tables on CDC Stacks (https://stacks.cdc.gov/cbrowse?pid=cdc%3A49375) are for 2023, and WONDER covers 2016–2023. The weekly NNDSS data on data.cdc.gov has provisional totals for 2024 and later, but these aren't included here. To add a year once CDC finalizes it, append it to `wonder/nndss_annual_2017_2023.csv` and rerun `build_1943_2023.py`.
+
 The 2017 numbers don't match exactly between the two sources. Most conditions are within a few percent. WONDER is 18–63% lower for Lyme, spotted fever rickettsiosis, STEC and leptospirosis, and 35% higher for animal rabies. See `wonder/overlap_2017.csv`.
 
 Mapping notes:
