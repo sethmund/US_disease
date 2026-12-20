@@ -1,0 +1,834 @@
+Condition,Year,Cases
+Anthrax,2017,0
+Anthrax,2018,1
+Anthrax,2019,1
+Anthrax,2020,1
+Anthrax,2021,0
+Anthrax,2022,0
+Anthrax,2023,0
+"Arboviral diseases, Chikungunya virus disease",2017,156
+"Arboviral diseases, Chikungunya virus disease",2018,117
+"Arboviral diseases, Chikungunya virus disease",2019,192
+"Arboviral diseases, Chikungunya virus disease",2020,37
+"Arboviral diseases, Chikungunya virus disease",2021,35
+"Arboviral diseases, Chikungunya virus disease",2022,81
+"Arboviral diseases, Chikungunya virus disease",2023,150
+"Arboviral diseases, Eastern equine encephalitis virus disease, Neuroinvasive",2017,5
+"Arboviral diseases, Eastern equine encephalitis virus disease, Neuroinvasive",2018,6
+"Arboviral diseases, Eastern equine encephalitis virus disease, Neuroinvasive",2019,38
+"Arboviral diseases, Eastern equine encephalitis virus disease, Neuroinvasive",2020,13
+"Arboviral diseases, Eastern equine encephalitis virus disease, Neuroinvasive",2021,5
+"Arboviral diseases, Eastern equine encephalitis virus disease, Neuroinvasive",2022,1
+"Arboviral diseases, Eastern equine encephalitis virus disease, Neuroinvasive",2023,7
+"Arboviral diseases, Eastern equine encephalitis virus disease, Non-neuroinvasive",2017,0
+"Arboviral diseases, Eastern equine encephalitis virus disease, Non-neuroinvasive",2018,0
+"Arboviral diseases, Eastern equine encephalitis virus disease, Non-neuroinvasive",2019,0
+"Arboviral diseases, Eastern equine encephalitis virus disease, Non-neuroinvasive",2020,0
+"Arboviral diseases, Eastern equine encephalitis virus disease, Non-neuroinvasive",2021,0
+"Arboviral diseases, Eastern equine encephalitis virus disease, Non-neuroinvasive",2022,0
+"Arboviral diseases, Eastern equine encephalitis virus disease, Non-neuroinvasive",2023,0
+"Arboviral diseases, Jamestown Canyon virus disease, Neuroinvasive",2017,58
+"Arboviral diseases, Jamestown Canyon virus disease, Neuroinvasive",2018,25
+"Arboviral diseases, Jamestown Canyon virus disease, Neuroinvasive",2019,25
+"Arboviral diseases, Jamestown Canyon virus disease, Neuroinvasive",2020,10
+"Arboviral diseases, Jamestown Canyon virus disease, Neuroinvasive",2021,21
+"Arboviral diseases, Jamestown Canyon virus disease, Neuroinvasive",2022,11
+"Arboviral diseases, Jamestown Canyon virus disease, Neuroinvasive",2023,20
+"Arboviral diseases, Jamestown Canyon virus disease, Non-neuroinvasive",2017,17
+"Arboviral diseases, Jamestown Canyon virus disease, Non-neuroinvasive",2018,16
+"Arboviral diseases, Jamestown Canyon virus disease, Non-neuroinvasive",2019,20
+"Arboviral diseases, Jamestown Canyon virus disease, Non-neuroinvasive",2020,3
+"Arboviral diseases, Jamestown Canyon virus disease, Non-neuroinvasive",2021,11
+"Arboviral diseases, Jamestown Canyon virus disease, Non-neuroinvasive",2022,1
+"Arboviral diseases, Jamestown Canyon virus disease, Non-neuroinvasive",2023,7
+"Arboviral diseases, La Crosse virus disease, Neuroinvasive",2017,63
+"Arboviral diseases, La Crosse virus disease, Neuroinvasive",2018,83
+"Arboviral diseases, La Crosse virus disease, Neuroinvasive",2019,48
+"Arboviral diseases, La Crosse virus disease, Neuroinvasive",2020,84
+"Arboviral diseases, La Crosse virus disease, Neuroinvasive",2021,39
+"Arboviral diseases, La Crosse virus disease, Neuroinvasive",2022,19
+"Arboviral diseases, La Crosse virus disease, Neuroinvasive",2023,34
+"Arboviral diseases, La Crosse virus disease, Non-neuroinvasive",2017,0
+"Arboviral diseases, La Crosse virus disease, Non-neuroinvasive",2018,3
+"Arboviral diseases, La Crosse virus disease, Non-neuroinvasive",2019,7
+"Arboviral diseases, La Crosse virus disease, Non-neuroinvasive",2020,4
+"Arboviral diseases, La Crosse virus disease, Non-neuroinvasive",2021,1
+"Arboviral diseases, La Crosse virus disease, Non-neuroinvasive",2022,3
+"Arboviral diseases, La Crosse virus disease, Non-neuroinvasive",2023,1
+"Arboviral diseases, Powassan virus disease, Neuroinvasive",2017,33
+"Arboviral diseases, Powassan virus disease, Neuroinvasive",2018,21
+"Arboviral diseases, Powassan virus disease, Neuroinvasive",2019,39
+"Arboviral diseases, Powassan virus disease, Neuroinvasive",2020,19
+"Arboviral diseases, Powassan virus disease, Neuroinvasive",2021,24
+"Arboviral diseases, Powassan virus disease, Neuroinvasive",2022,42
+"Arboviral diseases, Powassan virus disease, Neuroinvasive",2023,47
+"Arboviral diseases, Powassan virus disease, Non-neuroinvasive",2017,1
+"Arboviral diseases, Powassan virus disease, Non-neuroinvasive",2018,0
+"Arboviral diseases, Powassan virus disease, Non-neuroinvasive",2019,4
+"Arboviral diseases, Powassan virus disease, Non-neuroinvasive",2020,1
+"Arboviral diseases, Powassan virus disease, Non-neuroinvasive",2021,1
+"Arboviral diseases, Powassan virus disease, Non-neuroinvasive",2022,4
+"Arboviral diseases, Powassan virus disease, Non-neuroinvasive",2023,2
+"Arboviral diseases, St. Louis encephalitis virus disease, Neuroinvasive",2017,6
+"Arboviral diseases, St. Louis encephalitis virus disease, Neuroinvasive",2018,5
+"Arboviral diseases, St. Louis encephalitis virus disease, Neuroinvasive",2019,15
+"Arboviral diseases, St. Louis encephalitis virus disease, Neuroinvasive",2020,14
+"Arboviral diseases, St. Louis encephalitis virus disease, Neuroinvasive",2021,11
+"Arboviral diseases, St. Louis encephalitis virus disease, Neuroinvasive",2022,28
+"Arboviral diseases, St. Louis encephalitis virus disease, Neuroinvasive",2023,14
+"Arboviral diseases, St. Louis encephalitis virus disease, Non-neuroinvasive",2017,5
+"Arboviral diseases, St. Louis encephalitis virus disease, Non-neuroinvasive",2018,3
+"Arboviral diseases, St. Louis encephalitis virus disease, Non-neuroinvasive",2019,2
+"Arboviral diseases, St. Louis encephalitis virus disease, Non-neuroinvasive",2020,2
+"Arboviral diseases, St. Louis encephalitis virus disease, Non-neuroinvasive",2021,6
+"Arboviral diseases, St. Louis encephalitis virus disease, Non-neuroinvasive",2022,6
+"Arboviral diseases, St. Louis encephalitis virus disease, Non-neuroinvasive",2023,7
+"Arboviral diseases, West Nile virus disease, Neuroinvasive",2017,1425
+"Arboviral diseases, West Nile virus disease, Neuroinvasive",2018,1656
+"Arboviral diseases, West Nile virus disease, Neuroinvasive",2019,636
+"Arboviral diseases, West Nile virus disease, Neuroinvasive",2020,558
+"Arboviral diseases, West Nile virus disease, Neuroinvasive",2021,2007
+"Arboviral diseases, West Nile virus disease, Neuroinvasive",2022,828
+"Arboviral diseases, West Nile virus disease, Neuroinvasive",2023,1791
+"Arboviral diseases, West Nile virus disease, Non-neuroinvasive",2017,672
+"Arboviral diseases, West Nile virus disease, Non-neuroinvasive",2018,989
+"Arboviral diseases, West Nile virus disease, Non-neuroinvasive",2019,338
+"Arboviral diseases, West Nile virus disease, Non-neuroinvasive",2020,172
+"Arboviral diseases, West Nile virus disease, Non-neuroinvasive",2021,899
+"Arboviral diseases, West Nile virus disease, Non-neuroinvasive",2022,310
+"Arboviral diseases, West Nile virus disease, Non-neuroinvasive",2023,839
+"Arboviral diseases, Western equine encephalitis virus disease, Neuroinvasive",2017,0
+"Arboviral diseases, Western equine encephalitis virus disease, Neuroinvasive",2018,0
+"Arboviral diseases, Western equine encephalitis virus disease, Neuroinvasive",2019,0
+"Arboviral diseases, Western equine encephalitis virus disease, Neuroinvasive",2020,0
+"Arboviral diseases, Western equine encephalitis virus disease, Neuroinvasive",2021,0
+"Arboviral diseases, Western equine encephalitis virus disease, Neuroinvasive",2022,0
+"Arboviral diseases, Western equine encephalitis virus disease, Neuroinvasive",2023,0
+"Arboviral diseases, Western equine encephalitis virus disease, Non-neuroinvasive",2017,0
+"Arboviral diseases, Western equine encephalitis virus disease, Non-neuroinvasive",2018,0
+"Arboviral diseases, Western equine encephalitis virus disease, Non-neuroinvasive",2019,0
+"Arboviral diseases, Western equine encephalitis virus disease, Non-neuroinvasive",2020,0
+"Arboviral diseases, Western equine encephalitis virus disease, Non-neuroinvasive",2021,0
+"Arboviral diseases, Western equine encephalitis virus disease, Non-neuroinvasive",2022,0
+"Arboviral diseases, Western equine encephalitis virus disease, Non-neuroinvasive",2023,0
+"Babesiosis, Total",2017,2368
+"Babesiosis, Total",2018,2160
+"Babesiosis, Total",2019,2420
+"Babesiosis, Total",2020,1820
+"Babesiosis, Total",2021,2674
+"Babesiosis, Total",2022,2111
+"Babesiosis, Total",2023,3586
+"Babesiosis, Confirmed",2017,1994
+"Babesiosis, Confirmed",2018,1861
+"Babesiosis, Confirmed",2019,2066
+"Babesiosis, Confirmed",2020,1631
+"Babesiosis, Confirmed",2021,2429
+"Babesiosis, Confirmed",2022,1812
+"Babesiosis, Confirmed",2023,3116
+"Babesiosis, Probable",2017,374
+"Babesiosis, Probable",2018,299
+"Babesiosis, Probable",2019,354
+"Babesiosis, Probable",2020,189
+"Babesiosis, Probable",2021,245
+"Babesiosis, Probable",2022,299
+"Babesiosis, Probable",2023,470
+"Botulism, Total",2017,177
+"Botulism, Total",2018,225
+"Botulism, Total",2019,196
+"Botulism, Total",2020,189
+"Botulism, Total",2021,236
+"Botulism, Total",2022,197
+"Botulism, Total",2023,205
+"Botulism, Foodborne",2017,19
+"Botulism, Foodborne",2018,17
+"Botulism, Foodborne",2019,20
+"Botulism, Foodborne",2020,8
+"Botulism, Foodborne",2021,20
+"Botulism, Foodborne",2022,6
+"Botulism, Foodborne",2023,17
+"Botulism, Infant",2017,137
+"Botulism, Infant",2018,157
+"Botulism, Infant",2019,148
+"Botulism, Infant",2020,146
+"Botulism, Infant",2021,171
+"Botulism, Infant",2022,163
+"Botulism, Infant",2023,174
+"Botulism, Other (wound & unspecified)",2017,21
+"Botulism, Other (wound & unspecified)",2018,51
+"Botulism, Other (wound & unspecified)",2019,28
+"Botulism, Other (wound & unspecified)",2020,35
+"Botulism, Other (wound & unspecified)",2021,45
+"Botulism, Other (wound & unspecified)",2022,28
+"Botulism, Other (wound & unspecified)",2023,14
+Brucellosis,2017,140
+Brucellosis,2018,138
+Brucellosis,2019,165
+Brucellosis,2020,87
+Brucellosis,2021,114
+Brucellosis,2022,126
+Brucellosis,2023,145
+Campylobacteriosis,2017,67537
+Campylobacteriosis,2018,70200
+Campylobacteriosis,2019,71509
+Campylobacteriosis,2020,51764
+Campylobacteriosis,2021,63409
+Campylobacteriosis,2022,66613
+Campylobacteriosis,2023,81547
+"Candida auris, clinical",2017,0
+"Candida auris, clinical",2018,0
+"Candida auris, clinical",2019,175
+"Candida auris, clinical",2020,255
+"Candida auris, clinical",2021,608
+"Candida auris, clinical",2022,1001
+"Candida auris, clinical",2023,3200
+"Candida auris, screening",2017,0
+"Candida auris, screening",2018,0
+"Candida auris, screening",2019,0
+"Candida auris, screening",2020,0
+"Candida auris, screening",2021,0
+"Candida auris, screening",2022,0
+"Candida auris, screening",2023,4366
+Carbapenemase-producing carbapenem-resistant Enterobacteriaceae,2017,0
+Carbapenemase-producing carbapenem-resistant Enterobacteriaceae,2018,0
+Carbapenemase-producing carbapenem-resistant Enterobacteriaceae,2019,1483
+Carbapenemase-producing carbapenem-resistant Enterobacteriaceae,2020,1848
+Carbapenemase-producing carbapenem-resistant Enterobacteriaceae,2021,2328
+Carbapenemase-producing carbapenem-resistant Enterobacteriaceae,2022,2818
+Carbapenemase-producing carbapenem-resistant Enterobacteriaceae,2023,0
+"Carbapenemase-Producing Organisms (CPO),Total",2017,0
+"Carbapenemase-Producing Organisms (CPO),Total",2018,0
+"Carbapenemase-Producing Organisms (CPO),Total",2019,0
+"Carbapenemase-Producing Organisms (CPO),Total",2020,0
+"Carbapenemase-Producing Organisms (CPO),Total",2021,0
+"Carbapenemase-Producing Organisms (CPO),Total",2022,0
+"Carbapenemase-Producing Organisms (CPO),Total",2023,6910
+Chancroid,2017,7
+Chancroid,2018,3
+Chancroid,2019,8
+Chancroid,2020,0
+Chancroid,2021,3
+Chancroid,2022,1
+Chancroid,2023,4
+Chlamydia trachomatis infection,2017,1708569
+Chlamydia trachomatis infection,2018,1758668
+Chlamydia trachomatis infection,2019,1808703
+Chlamydia trachomatis infection,2020,1579837
+Chlamydia trachomatis infection,2021,1613840
+Chlamydia trachomatis infection,2022,1649584
+Chlamydia trachomatis infection,2023,1648444
+Cholera,2017,10
+Cholera,2018,14
+Cholera,2019,14
+Cholera,2020,1
+Cholera,2021,5
+Cholera,2022,12
+Cholera,2023,19
+Coccidioidomycosis,2017,14364
+Coccidioidomycosis,2018,15611
+Coccidioidomycosis,2019,18407
+Coccidioidomycosis,2020,19220
+Coccidioidomycosis,2021,20201
+Coccidioidomycosis,2022,17612
+Coccidioidomycosis,2023,21012
+"Coccidioidomycosis, confirmed",2017,0
+"Coccidioidomycosis, confirmed",2018,0
+"Coccidioidomycosis, confirmed",2019,0
+"Coccidioidomycosis, confirmed",2020,0
+"Coccidioidomycosis, confirmed",2021,0
+"Coccidioidomycosis, confirmed",2022,0
+"Coccidioidomycosis, confirmed",2023,20685
+"Coccidioidomycosis, probable",2017,0
+"Coccidioidomycosis, probable",2018,0
+"Coccidioidomycosis, probable",2019,0
+"Coccidioidomycosis, probable",2020,0
+"Coccidioidomycosis, probable",2021,0
+"Coccidioidomycosis, probable",2022,0
+"Coccidioidomycosis, probable",2023,327
+"Coronavirus Disease 2019 (COVID-19), Total",2017,0
+"Coronavirus Disease 2019 (COVID-19), Total",2018,0
+"Coronavirus Disease 2019 (COVID-19), Total",2019,0
+"Coronavirus Disease 2019 (COVID-19), Total",2020,21149731
+"Coronavirus Disease 2019 (COVID-19), Total",2021,36096494
+"Coronavirus Disease 2019 (COVID-19), Total",2022,43132795
+"Coronavirus Disease 2019 (COVID-19), Total",2023,7370422
+"Cryptosporidiosis, Total",2017,11414
+"Cryptosporidiosis, Total",2018,12533
+"Cryptosporidiosis, Total",2019,13975
+"Cryptosporidiosis, Total",2020,7648
+"Cryptosporidiosis, Total",2021,9155
+"Cryptosporidiosis, Total",2022,12606
+"Cryptosporidiosis, Total",2023,13310
+"Cryptosporidiosis, Confirmed",2017,8043
+"Cryptosporidiosis, Confirmed",2018,8980
+"Cryptosporidiosis, Confirmed",2019,10185
+"Cryptosporidiosis, Confirmed",2020,5861
+"Cryptosporidiosis, Confirmed",2021,7191
+"Cryptosporidiosis, Confirmed",2022,10169
+"Cryptosporidiosis, Confirmed",2023,10584
+"Cryptosporidiosis, Probable",2017,3371
+"Cryptosporidiosis, Probable",2018,3553
+"Cryptosporidiosis, Probable",2019,3790
+"Cryptosporidiosis, Probable",2020,1787
+"Cryptosporidiosis, Probable",2021,1964
+"Cryptosporidiosis, Probable",2022,2437
+"Cryptosporidiosis, Probable",2023,2726
+Cyclosporiasis,2017,1194
+Cyclosporiasis,2018,3519
+Cyclosporiasis,2019,4703
+Cyclosporiasis,2020,2689
+Cyclosporiasis,2021,2424
+Cyclosporiasis,2022,3091
+Cyclosporiasis,2023,4463
+"Dengue virus infections, Dengue",2017,437
+"Dengue virus infections, Dengue",2018,424
+"Dengue virus infections, Dengue",2019,1414
+"Dengue virus infections, Dengue",2020,441
+"Dengue virus infections, Dengue",2021,182
+"Dengue virus infections, Dengue",2022,1454
+"Dengue virus infections, Dengue",2023,1944
+"Dengue virus infections, Dengue-like illness",2017,8
+"Dengue virus infections, Dengue-like illness",2018,41
+"Dengue virus infections, Dengue-like illness",2019,43
+"Dengue virus infections, Dengue-like illness",2020,9
+"Dengue virus infections, Dengue-like illness",2021,7
+"Dengue virus infections, Dengue-like illness",2022,33
+"Dengue virus infections, Dengue-like illness",2023,23
+"Dengue virus infections, Severe dengue",2017,9
+"Dengue virus infections, Severe dengue",2018,9
+"Dengue virus infections, Severe dengue",2019,30
+"Dengue virus infections, Severe dengue",2020,0
+"Dengue virus infections, Severe dengue",2021,4
+"Dengue virus infections, Severe dengue",2022,43
+"Dengue virus infections, Severe dengue",2023,53
+Diphtheria,2017,0
+Diphtheria,2018,1
+Diphtheria,2019,2
+Diphtheria,2020,1
+Diphtheria,2021,0
+Diphtheria,2022,1
+Diphtheria,2023,2
+"Ehrlichiosis and Anaplasmosis, Anaplasma phagocytophilum infection",2017,5762
+"Ehrlichiosis and Anaplasmosis, Anaplasma phagocytophilum infection",2018,4008
+"Ehrlichiosis and Anaplasmosis, Anaplasma phagocytophilum infection",2019,5655
+"Ehrlichiosis and Anaplasmosis, Anaplasma phagocytophilum infection",2020,3637
+"Ehrlichiosis and Anaplasmosis, Anaplasma phagocytophilum infection",2021,6729
+"Ehrlichiosis and Anaplasmosis, Anaplasma phagocytophilum infection",2022,5651
+"Ehrlichiosis and Anaplasmosis, Anaplasma phagocytophilum infection",2023,7279
+"Ehrlichiosis and Anaplasmosis, Ehrlichia chaffeensis infection",2017,1642
+"Ehrlichiosis and Anaplasmosis, Ehrlichia chaffeensis infection",2018,1799
+"Ehrlichiosis and Anaplasmosis, Ehrlichia chaffeensis infection",2019,2093
+"Ehrlichiosis and Anaplasmosis, Ehrlichia chaffeensis infection",2020,1178
+"Ehrlichiosis and Anaplasmosis, Ehrlichia chaffeensis infection",2021,1337
+"Ehrlichiosis and Anaplasmosis, Ehrlichia chaffeensis infection",2022,1569
+"Ehrlichiosis and Anaplasmosis, Ehrlichia chaffeensis infection",2023,1907
+"Ehrlichiosis and Anaplasmosis, Ehrlichia ewingii infection",2017,45
+"Ehrlichiosis and Anaplasmosis, Ehrlichia ewingii infection",2018,33
+"Ehrlichiosis and Anaplasmosis, Ehrlichia ewingii infection",2019,43
+"Ehrlichiosis and Anaplasmosis, Ehrlichia ewingii infection",2020,21
+"Ehrlichiosis and Anaplasmosis, Ehrlichia ewingii infection",2021,19
+"Ehrlichiosis and Anaplasmosis, Ehrlichia ewingii infection",2022,25
+"Ehrlichiosis and Anaplasmosis, Ehrlichia ewingii infection",2023,26
+"Ehrlichiosis and Anaplasmosis, Undetermined ehrlichiosis/anaplasmosis",2017,269
+"Ehrlichiosis and Anaplasmosis, Undetermined ehrlichiosis/anaplasmosis",2018,283
+"Ehrlichiosis and Anaplasmosis, Undetermined ehrlichiosis/anaplasmosis",2019,185
+"Ehrlichiosis and Anaplasmosis, Undetermined ehrlichiosis/anaplasmosis",2020,50
+"Ehrlichiosis and Anaplasmosis, Undetermined ehrlichiosis/anaplasmosis",2021,77
+"Ehrlichiosis and Anaplasmosis, Undetermined ehrlichiosis/anaplasmosis",2022,95
+"Ehrlichiosis and Anaplasmosis, Undetermined ehrlichiosis/anaplasmosis",2023,89
+Giardiasis,2017,15193
+Giardiasis,2018,15548
+Giardiasis,2019,14860
+Giardiasis,2020,9453
+Giardiasis,2021,11643
+Giardiasis,2022,13819
+Giardiasis,2023,16178
+Gonorrhea,2017,555608
+Gonorrhea,2018,583405
+Gonorrhea,2019,616392
+Gonorrhea,2020,677751
+Gonorrhea,2021,699585
+Gonorrhea,2022,648010
+Gonorrhea,2023,601262
+"Haemophilus influenzae, invasive disease, All ages, all serotypes",2017,5548
+"Haemophilus influenzae, invasive disease, All ages, all serotypes",2018,5573
+"Haemophilus influenzae, invasive disease, All ages, all serotypes",2019,6143
+"Haemophilus influenzae, invasive disease, All ages, all serotypes",2020,2996
+"Haemophilus influenzae, invasive disease, All ages, all serotypes",2021,3042
+"Haemophilus influenzae, invasive disease, All ages, all serotypes",2022,5336
+"Haemophilus influenzae, invasive disease, All ages, all serotypes",2023,6827
+Hansen's disease,2017,94
+Hansen's disease,2018,90
+Hansen's disease,2019,77
+Hansen's disease,2020,68
+Hansen's disease,2021,57
+Hansen's disease,2022,62
+Hansen's disease,2023,88
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,2
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,2
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,3
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,2
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,2
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,1
+Hantavirus pulmonary syndrome,2017,33
+Hantavirus pulmonary syndrome,2018,18
+Hantavirus pulmonary syndrome,2019,18
+Hantavirus pulmonary syndrome,2020,14
+Hantavirus pulmonary syndrome,2021,14
+Hantavirus pulmonary syndrome,2022,11
+Hantavirus pulmonary syndrome,2023,26
+Hemolytic uremic syndrome post-diarrheal,2017,338
+Hemolytic uremic syndrome post-diarrheal,2018,376
+Hemolytic uremic syndrome post-diarrheal,2019,392
+Hemolytic uremic syndrome post-diarrheal,2020,167
+Hemolytic uremic syndrome post-diarrheal,2021,302
+Hemolytic uremic syndrome post-diarrheal,2022,312
+Hemolytic uremic syndrome post-diarrheal,2023,276
+"Hepatitis, A",2017,3365
+"Hepatitis, A",2018,12474
+"Hepatitis, A",2019,18846
+"Hepatitis, A",2020,9946
+"Hepatitis, A",2021,5726
+"Hepatitis, A",2022,2264
+"Hepatitis, A",2023,1643
+"Hepatitis, B, acute",2017,3409
+"Hepatitis, B, acute",2018,3322
+"Hepatitis, B, acute",2019,3544
+"Hepatitis, B, acute",2020,2155
+"Hepatitis, B, acute",2021,2044
+"Hepatitis, B, acute",2022,2126
+"Hepatitis, B, acute",2023,2212
+"Hepatitis, B, perinatal infection",2017,31
+"Hepatitis, B, perinatal infection",2018,23
+"Hepatitis, B, perinatal infection",2019,19
+"Hepatitis, B, perinatal infection",2020,10
+"Hepatitis, B, perinatal infection",2021,17
+"Hepatitis, B, perinatal infection",2022,13
+"Hepatitis, B, perinatal infection",2023,7
+"Hepatitis, C, acute",2017,4225
+"Hepatitis, C, acute",2018,4768
+"Hepatitis, C, acute",2019,5479
+"Hepatitis, C, acute",2020,6025
+"Hepatitis, C, acute",2021,6028
+"Hepatitis, C, acute",2022,5628
+"Hepatitis, C, acute",2023,5538
+"Hepatitis, C, perinatal infection",2017,0
+"Hepatitis, C, perinatal infection",2018,214
+"Hepatitis, C, perinatal infection",2019,217
+"Hepatitis, C, perinatal infection",2020,165
+"Hepatitis, C, perinatal infection",2021,200
+"Hepatitis, C, perinatal infection",2022,197
+"Hepatitis, C, perinatal infection",2023,235
+Human immunodeficiency virus diagnoses,2017,33938
+Human immunodeficiency virus diagnoses,2018,32999
+Human immunodeficiency virus diagnoses,2019,31723
+Human immunodeficiency virus diagnoses,2020,25007
+Human immunodeficiency virus diagnoses,2021,31269
+Human immunodeficiency virus diagnoses,2022,37663
+Human immunodeficiency virus diagnoses,2023,38850
+Influenza-associated pediatric mortality,2017,126
+Influenza-associated pediatric mortality,2018,159
+Influenza-associated pediatric mortality,2019,160
+Influenza-associated pediatric mortality,2020,171
+Influenza-associated pediatric mortality,2021,6
+Influenza-associated pediatric mortality,2022,116
+Influenza-associated pediatric mortality,2023,142
+"Invasive pneumococcal disease, All ages",2017,19780
+"Invasive pneumococcal disease, All ages",2018,19857
+"Invasive pneumococcal disease, All ages",2019,19951
+"Invasive pneumococcal disease, All ages",2020,11946
+"Invasive pneumococcal disease, All ages",2021,12098
+"Invasive pneumococcal disease, All ages",2022,18362
+"Invasive pneumococcal disease, All ages",2023,21151
+Legionellosis,2017,7458
+Legionellosis,2018,9933
+Legionellosis,2019,8890
+Legionellosis,2020,6310
+Legionellosis,2021,8442
+Legionellosis,2022,7512
+Legionellosis,2023,8101
+Leptospirosis,2017,72
+Leptospirosis,2018,91
+Leptospirosis,2019,94
+Leptospirosis,2020,51
+Leptospirosis,2021,69
+Leptospirosis,2022,62
+Leptospirosis,2023,94
+"Listeriosis, Total",2017,887
+"Listeriosis, Total",2018,864
+"Listeriosis, Total",2019,928
+"Listeriosis, Total",2020,780
+"Listeriosis, Total",2021,977
+"Listeriosis, Total",2022,963
+"Listeriosis, Total",2023,998
+"Lyme disease, Total",2017,42743
+"Lyme disease, Total",2018,33666
+"Lyme disease, Total",2019,34945
+"Lyme disease, Total",2020,18000
+"Lyme disease, Total",2021,24610
+"Lyme disease, Total",2022,62428
+"Lyme disease, Total",2023,89468
+"Lyme disease, Confirmed",2017,29513
+"Lyme disease, Confirmed",2018,23558
+"Lyme disease, Confirmed",2019,23453
+"Lyme disease, Confirmed",2020,12123
+"Lyme disease, Confirmed",2021,16211
+"Lyme disease, Confirmed",2022,2066
+"Lyme disease, Confirmed",2023,3530
+"Lyme disease, Probable",2017,13230
+"Lyme disease, Probable",2018,10108
+"Lyme disease, Probable",2019,11492
+"Lyme disease, Probable",2020,5877
+"Lyme disease, Probable",2021,8399
+"Lyme disease, Probable",2022,60362
+"Lyme disease, Probable",2023,85938
+Malaria,2017,2056
+Malaria,2018,1748
+Malaria,2019,1936
+Malaria,2020,603
+Malaria,2021,1503
+Malaria,2022,1932
+Malaria,2023,2606
+"Measles, Total",2017,120
+"Measles, Total",2018,375
+"Measles, Total",2019,1275
+"Measles, Total",2020,12
+"Measles, Total",2021,48
+"Measles, Total",2022,121
+"Measles, Total",2023,64
+"Measles, Indigenous",2017,99
+"Measles, Indigenous",2018,296
+"Measles, Indigenous",2019,1192
+"Measles, Indigenous",2020,6
+"Measles, Indigenous",2021,29
+"Measles, Indigenous",2022,98
+"Measles, Indigenous",2023,42
+"Measles, Imported",2017,21
+"Measles, Imported",2018,79
+"Measles, Imported",2019,83
+"Measles, Imported",2020,6
+"Measles, Imported",2021,19
+"Measles, Imported",2022,23
+"Measles, Imported",2023,22
+Melioidosis,2017,0
+Melioidosis,2018,0
+Melioidosis,2019,0
+Melioidosis,2020,0
+Melioidosis,2021,0
+Melioidosis,2022,0
+Melioidosis,2023,6
+"Meningococcal disease, All serogroups",2017,353
+"Meningococcal disease, All serogroups",2018,327
+"Meningococcal disease, All serogroups",2019,371
+"Meningococcal disease, All serogroups",2020,242
+"Meningococcal disease, All serogroups",2021,208
+"Meningococcal disease, All serogroups",2022,312
+"Meningococcal disease, All serogroups",2023,438
+Mpox,2017,0
+Mpox,2018,0
+Mpox,2019,0
+Mpox,2020,0
+Mpox,2021,0
+Mpox,2022,29821
+Mpox,2023,1730
+Mumps,2017,6109
+Mumps,2018,2515
+Mumps,2019,3780
+Mumps,2020,694
+Mumps,2021,189
+Mumps,2022,386
+Mumps,2023,433
+Novel Influenza A virus infections,2017,66
+Novel Influenza A virus infections,2018,14
+Novel Influenza A virus infections,2019,1
+Novel Influenza A virus infections,2020,0
+Novel Influenza A virus infections,2021,16
+Novel Influenza A virus infections,2022,12
+Novel Influenza A virus infections,2023,3
+Paratyphoid fever,2017,0
+Paratyphoid fever,2018,133
+Paratyphoid fever,2019,0
+Paratyphoid fever,2020,0
+Paratyphoid fever,2021,0
+Paratyphoid fever,2022,0
+Paratyphoid fever,2023,0
+Pertussis,2017,18975
+Pertussis,2018,15609
+Pertussis,2019,18617
+Pertussis,2020,6124
+Pertussis,2021,2116
+Pertussis,2022,3044
+Pertussis,2023,7063
+Plague,2017,5
+Plague,2018,1
+Plague,2019,1
+Plague,2020,9
+Plague,2021,4
+Plague,2022,0
+Plague,2023,2
+"Poliomyelitis, paralytic",2017,0
+"Poliomyelitis, paralytic",2018,0
+"Poliomyelitis, paralytic",2019,0
+"Poliomyelitis, paralytic",2020,0
+"Poliomyelitis, paralytic",2021,0
+"Poliomyelitis, paralytic",2022,1
+"Poliomyelitis, paralytic",2023,0
+Psittacosis,2017,5
+Psittacosis,2018,22
+Psittacosis,2019,4
+Psittacosis,2020,8
+Psittacosis,2021,4
+Psittacosis,2022,7
+Psittacosis,2023,1
+"Q fever, Total",2017,193
+"Q fever, Total",2018,215
+"Q fever, Total",2019,212
+"Q fever, Total",2020,120
+"Q fever, Total",2021,192
+"Q fever, Total",2022,194
+"Q fever, Total",2023,219
+"Q fever, Acute",2017,153
+"Q fever, Acute",2018,178
+"Q fever, Acute",2019,178
+"Q fever, Acute",2020,90
+"Q fever, Acute",2021,165
+"Q fever, Acute",2022,171
+"Q fever, Acute",2023,181
+"Q fever, Chronic",2017,40
+"Q fever, Chronic",2018,37
+"Q fever, Chronic",2019,34
+"Q fever, Chronic",2020,30
+"Q fever, Chronic",2021,27
+"Q fever, Chronic",2022,23
+"Q fever, Chronic",2023,38
+"Rabies, Animal",2017,4423
+"Rabies, Animal",2018,4984
+"Rabies, Animal",2019,4645
+"Rabies, Animal",2020,4457
+"Rabies, Animal",2021,3641
+"Rabies, Animal",2022,3558
+"Rabies, Animal",2023,3709
+"Rabies, Human",2017,2
+"Rabies, Human",2018,3
+"Rabies, Human",2019,0
+"Rabies, Human",2020,0
+"Rabies, Human",2021,5
+"Rabies, Human",2022,0
+"Rabies, Human",2023,0
+Rubella,2017,7
+Rubella,2018,4
+Rubella,2019,6
+Rubella,2020,6
+Rubella,2021,7
+Rubella,2022,7
+Rubella,2023,11
+"Rubella, congenital syndrome",2017,5
+"Rubella, congenital syndrome",2018,0
+"Rubella, congenital syndrome",2019,1
+"Rubella, congenital syndrome",2020,0
+"Rubella, congenital syndrome",2021,0
+"Rubella, congenital syndrome",2022,0
+"Rubella, congenital syndrome",2023,1
+Salmonella Paratyphi infection,2017,0
+Salmonella Paratyphi infection,2018,0
+Salmonella Paratyphi infection,2019,155
+Salmonella Paratyphi infection,2020,75
+Salmonella Paratyphi infection,2021,64
+Salmonella Paratyphi infection,2022,130
+Salmonella Paratyphi infection,2023,181
+Salmonella Typhi infection,2017,0
+Salmonella Typhi infection,2018,0
+Salmonella Typhi infection,2019,409
+Salmonella Typhi infection,2020,182
+Salmonella Typhi infection,2021,234
+Salmonella Typhi infection,2022,442
+Salmonella Typhi infection,2023,535
+Salmonellosis,2017,54285
+Salmonellosis,2018,0
+Salmonellosis,2019,0
+Salmonellosis,2020,0
+Salmonellosis,2021,0
+Salmonellosis,2022,0
+Salmonellosis,2023,0
+Salmonellosis (excluding paratyphoid fever and typhoid fever),2017,0
+Salmonellosis (excluding paratyphoid fever and typhoid fever),2018,60999
+Salmonellosis (excluding paratyphoid fever and typhoid fever),2019,0
+Salmonellosis (excluding paratyphoid fever and typhoid fever),2020,0
+Salmonellosis (excluding paratyphoid fever and typhoid fever),2021,0
+Salmonellosis (excluding paratyphoid fever and typhoid fever),2022,0
+Salmonellosis (excluding paratyphoid fever and typhoid fever),2023,0
+Salmonellosis (excluding S. Typhi infection and S. Paratyphi infection),2017,0
+Salmonellosis (excluding S. Typhi infection and S. Paratyphi infection),2018,0
+Salmonellosis (excluding S. Typhi infection and S. Paratyphi infection),2019,58371
+Salmonellosis (excluding S. Typhi infection and S. Paratyphi infection),2020,45442
+Salmonellosis (excluding S. Typhi infection and S. Paratyphi infection),2021,49249
+Salmonellosis (excluding S. Typhi infection and S. Paratyphi infection),2022,56129
+Salmonellosis (excluding S. Typhi infection and S. Paratyphi infection),2023,60934
+Shiga toxin-producing Escherichia coli (STEC),2017,8672
+Shiga toxin-producing Escherichia coli (STEC),2018,15996
+Shiga toxin-producing Escherichia coli (STEC),2019,16939
+Shiga toxin-producing Escherichia coli (STEC),2020,9922
+Shiga toxin-producing Escherichia coli (STEC),2021,13943
+Shiga toxin-producing Escherichia coli (STEC),2022,16406
+Shiga toxin-producing Escherichia coli (STEC),2023,18844
+Shigellosis,2017,14912
+Shigellosis,2018,16333
+Shigellosis,2019,18574
+Shigellosis,2020,9108
+Shigellosis,2021,9999
+Shigellosis,2022,14744
+Shigellosis,2023,21769
+Smallpox,2017,0
+Smallpox,2018,0
+Smallpox,2019,0
+Smallpox,2020,0
+Smallpox,2021,0
+Smallpox,2022,0
+Smallpox,2023,0
+"Spotted fever rickettsiosis, Total",2017,6248
+"Spotted fever rickettsiosis, Total",2018,5544
+"Spotted fever rickettsiosis, Total",2019,5207
+"Spotted fever rickettsiosis, Total",2020,1175
+"Spotted fever rickettsiosis, Total",2021,1257
+"Spotted fever rickettsiosis, Total",2022,1292
+"Spotted fever rickettsiosis, Total",2023,1204
+Streptococcal toxic shock syndrome,2017,372
+Streptococcal toxic shock syndrome,2018,371
+Streptococcal toxic shock syndrome,2019,416
+Streptococcal toxic shock syndrome,2020,224
+Streptococcal toxic shock syndrome,2021,145
+Streptococcal toxic shock syndrome,2022,333
+Streptococcal toxic shock syndrome,2023,891
+"Syphilis, Total, all stages",2017,101567
+"Syphilis, Total, all stages",2018,115045
+"Syphilis, Total, all stages",2019,129813
+"Syphilis, Total, all stages",2020,133933
+"Syphilis, Total, all stages",2021,174367
+"Syphilis, Total, all stages",2022,207223
+"Syphilis, Total, all stages",2023,209119
+"Syphilis, Congenital",2017,918
+"Syphilis, Congenital",2018,1306
+"Syphilis, Congenital",2019,1870
+"Syphilis, Congenital",2020,2148
+"Syphilis, Congenital",2021,2820
+"Syphilis, Congenital",2022,3755
+"Syphilis, Congenital",2023,3882
+"Syphilis, Primary and secondary",2017,30644
+"Syphilis, Primary and secondary",2018,35063
+"Syphilis, Primary and secondary",2019,38992
+"Syphilis, Primary and secondary",2020,41654
+"Syphilis, Primary and secondary",2021,53034
+"Syphilis, Primary and secondary",2022,59010
+"Syphilis, Primary and secondary",2023,52988
+Tetanus,2017,33
+Tetanus,2018,23
+Tetanus,2019,26
+Tetanus,2020,17
+Tetanus,2021,28
+Tetanus,2022,26
+Tetanus,2023,18
+Toxic shock syndrome (other than Streptococcal),2017,30
+Toxic shock syndrome (other than Streptococcal),2018,33
+Toxic shock syndrome (other than Streptococcal),2019,44
+Toxic shock syndrome (other than Streptococcal),2020,24
+Toxic shock syndrome (other than Streptococcal),2021,15
+Toxic shock syndrome (other than Streptococcal),2022,31
+Toxic shock syndrome (other than Streptococcal),2023,39
+Trichinellosis,2017,15
+Trichinellosis,2018,1
+Trichinellosis,2019,7
+Trichinellosis,2020,0
+Trichinellosis,2021,2
+Trichinellosis,2022,9
+Trichinellosis,2023,1
+Tuberculosis,2017,9105
+Tuberculosis,2018,9025
+Tuberculosis,2019,8916
+Tuberculosis,2020,7174
+Tuberculosis,2021,7882
+Tuberculosis,2022,8331
+Tuberculosis,2023,9633
+Tularemia,2017,239
+Tularemia,2018,229
+Tularemia,2019,274
+Tularemia,2020,150
+Tularemia,2021,162
+Tularemia,2022,167
+Tularemia,2023,196
+Typhoid fever,2017,419
+Typhoid fever,2018,401
+Typhoid fever,2019,0
+Typhoid fever,2020,0
+Typhoid fever,2021,0
+Typhoid fever,2022,0
+Typhoid fever,2023,0
+Vancomycin-intermediate Staphylococcus aureus,2017,109
+Vancomycin-intermediate Staphylococcus aureus,2018,85
+Vancomycin-intermediate Staphylococcus aureus,2019,76
+Vancomycin-intermediate Staphylococcus aureus,2020,45
+Vancomycin-intermediate Staphylococcus aureus,2021,73
+Vancomycin-intermediate Staphylococcus aureus,2022,82
+Vancomycin-intermediate Staphylococcus aureus,2023,59
+Vancomycin-resistant Staphylococcus aureus,2017,3
+Vancomycin-resistant Staphylococcus aureus,2018,0
+Vancomycin-resistant Staphylococcus aureus,2019,3
+Vancomycin-resistant Staphylococcus aureus,2020,1
+Vancomycin-resistant Staphylococcus aureus,2021,5
+Vancomycin-resistant Staphylococcus aureus,2022,2
+Vancomycin-resistant Staphylococcus aureus,2023,1
+Varicella morbidity,2017,8775
+Varicella morbidity,2018,8201
+Varicella morbidity,2019,8297
+Varicella morbidity,2020,2927
+Varicella morbidity,2021,3496
+Varicella morbidity,2022,4348
+Varicella morbidity,2023,6896
+"Vibriosis, Total",2017,2085
+"Vibriosis, Total",2018,2964
+"Vibriosis, Total",2019,2851
+"Vibriosis, Total",2020,1852
+"Vibriosis, Total",2021,2853
+"Vibriosis, Total",2022,3038
+"Vibriosis, Total",2023,3422
+Viral hemorrhagic fevers,2017,0
+Viral hemorrhagic fevers,2018,0
+Viral hemorrhagic fevers,2019,0
+Viral hemorrhagic fevers,2020,0
+Viral hemorrhagic fevers,2021,0
+Viral hemorrhagic fevers,2022,0
+Viral hemorrhagic fevers,2023,0
+Yellow fever,2017,0
+Yellow fever,2018,0
+Yellow fever,2019,0
+Yellow fever,2020,0
+Yellow fever,2021,1
+Yellow fever,2022,0
+Yellow fever,2023,0
+"Zika virus, Zika virus disease, congenital",2017,22
+"Zika virus, Zika virus disease, congenital",2018,2
+"Zika virus, Zika virus disease, congenital",2019,0
+"Zika virus, Zika virus disease, congenital",2020,0
+"Zika virus, Zika virus disease, congenital",2021,1
+"Zika virus, Zika virus disease, congenital",2022,1
+"Zika virus, Zika virus disease, congenital",2023,0
+"Zika virus, Zika virus disease, non-congenital",2017,497
+"Zika virus, Zika virus disease, non-congenital",2018,79
+"Zika virus, Zika virus disease, non-congenital",2019,28
+"Zika virus, Zika virus disease, non-congenital",2020,4
+"Zika virus, Zika virus disease, non-congenital",2021,2
+"Zika virus, Zika virus disease, non-congenital",2022,5
+"Zika virus, Zika virus disease, non-congenital",2023,6
+"Zika virus, Zika virus infection, congenital",2017,17
+"Zika virus, Zika virus infection, congenital",2018,8
+"Zika virus, Zika virus infection, congenital",2019,0
+"Zika virus, Zika virus infection, congenital",2020,0
+"Zika virus, Zika virus infection, congenital",2021,0
+"Zika virus, Zika virus infection, congenital",2022,0
+"Zika virus, Zika virus infection, congenital",2023,0
+"Zika virus, Zika virus infection, non-congenital",2017,641
+"Zika virus, Zika virus infection, non-congenital",2018,245
+"Zika virus, Zika virus infection, non-congenital",2019,177
+"Zika virus, Zika virus infection, non-congenital",2020,19
+"Zika virus, Zika virus infection, non-congenital",2021,0
+"Zika virus, Zika virus infection, non-congenital",2022,2
+"Zika virus, Zika virus infection, non-congenital",2023,1
